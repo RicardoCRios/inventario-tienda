@@ -14,5 +14,12 @@ public class Main {
         for (Producto producto : menu) {
             producto.mostrar();
         }
+        System.out.println();
+        System.out.println("Prueba de objetos:");
+        Producto prueba = new Producto("Choco", "Choco", "Vaso 500 ml", 15);
+        System.out.println(prueba.getNombre() + " cuesta $" + prueba.getPrecio());
+        prueba.cambiarPrecio(-5);
+        prueba.setDisponible(false);
+        System.out.println("Disponible: " + prueba.isDisponible());
     }
 }
